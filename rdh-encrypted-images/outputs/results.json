@@ -1,0 +1,14 @@
+{
+  "shape": [
+    256,
+    256
+  ],
+  "k": 3,
+  "n": 5,
+  "t": 1,
+  "embeddable_pixels": 63632,
+  "capacity_bits": 63600,
+  "message_bytes": 60,
+  "lossless": true,
+  "all_subsets_ok": true
+}
